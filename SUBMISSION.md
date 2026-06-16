@@ -62,7 +62,7 @@ Status: **31/31 tests green, deployed + verified on Atlantic, packaged as Pharos
   Warden gives an agent a budget, not your wallet: deposit funds and set on-chain per-period caps,
   max-per-tx, and allowlists — bounded autonomous spending on Pharos.
 - **Is this an AI Agent?** No (it's a Skill; the agent is Phase 2).
-- **Repo:** (push, then paste URL)
+- **Repo:** https://github.com/OoJae/warden-pharos (public)
 - **Deployed + verified:** Warden `0x609EA2D4c4bf0B94dC6697e7455f0942Bcc1D866` (Atlantic, chain 688689)
 - **Capabilities:** setPolicy, deposit/depositNative, setSpender, setAllowlisted, requestSpend, setPaused,
   withdraw, remainingAllowance/balanceOf/getPolicy
